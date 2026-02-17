@@ -1,0 +1,14 @@
+{
+  "name": "mark-trees",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "legacy_asc1": "legacy/windchimes_asc1.wav",
+    "legacy_desc1": "legacy/windchimes_desc1.wav",
+    "legacy_fastasc1": "legacy/windchimes_fastAsc1.wav",
+    "legacy_random": "legacy/windchimes_random.wav",
+    "legacy_slowasc1": "legacy/windchimes_slowAsc1.wav",
+    "legacy_slowdesc1": "legacy/windchimes_slowDesc1.wav"
+  }
+}
